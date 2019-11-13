@@ -25,9 +25,13 @@ Em setembro de 2015, mais de 150 líderes mundias estiveram na sede da ONU, em N
 
 
 ## O que essa ferramenta faz?
-Com essa ferramenta você é capaz de classificar seu projeto em um dos objetivos da Agenda 2030 da ONU. Você deve passar ao programa algumas informações sobre seu projeto, como título, resumo, unidade de ensino... E no final ele será classificado em um dos objetivos.
 
-**_Observação:_** Essa ferramenta foi desenvolvida sob uma base de dados de projetos da UFSM, e até o momento não é capaz de classificar todos os 17 objetivos.
+Na Universidade Federal de Santa Maria (UFSM) todos os projetos, sendo desenvolvidos desde 2015, devem estar categorizados em pelo menos um dos objetivos citados. Com o intuito de agilizar essa classificação, essa ferramenta está sendo desenvolvida. A partir dos dados de mais de 2000 projetos, o programa conta com uma Inteligência Artificial capaz de classificar um conjunto de dados passados para ele um dos objetivos da Agenda 2030.
+
+Você deve passar ao programa algumas [informações sobre seu projeto](https://github.com/LMicol/Categorizador-Objetivo-ONU/wiki/Informações-necessárias) e no final ele será classificado em um dos objetivos.
+
+**_Observação:_** Essa ferramenta foi desenvolvida sob uma base de dados de projetos da UFSM, e por enquanto não é capaz de classificar todos os 17 objetivos.
+Até o momento conseguimos classificar um projeto entre os objetivos: 2, 3, 4, 6, 8, 9, 11, 12, 15
 
 ***
 
