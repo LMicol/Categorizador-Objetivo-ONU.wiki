@@ -10,7 +10,7 @@ Com essa ferramenta você é capaz de classificar seu projeto em um dos objetivo
 ### Índice:
 
 1. [Informações necessárias para classificação](https://github.com/LMicol/Categorizador-Objetivo-ONU/wiki/Informações-necessárias)
-2. Plano de teste
+2. [Plano de teste](https://github.com/LMicol/Categorizador-Objetivo-ONU/wiki/Plano-de-Testes)
 
 
 
