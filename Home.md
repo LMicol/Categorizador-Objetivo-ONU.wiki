@@ -5,9 +5,11 @@ Com essa ferramenta você é capaz de classificar seu projeto em um dos objetivo
 
 **_Observação:_** Essa ferramenta foi desenvolvida sob uma base de dados de projetos da UFSM, e até o momento não é capaz de classificar todos os 17 objetivos.
 
+***
+
 ### Índice:
 
-1. Informações necessárias para classificação
+1. [Informações necessárias para classificação](https://github.com/LMicol/Categorizador-Objetivo-ONU/wiki/Informações-necessárias)
 2. Plano de teste
 
 
