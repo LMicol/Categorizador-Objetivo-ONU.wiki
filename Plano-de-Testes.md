@@ -6,7 +6,7 @@ Basta executar a ferramenta e inserir os dados necessários.
 
 ## Passo a passo:
 ### 1. Execute o arquivo "sem nome ainda.py"
-### 2. Insira os dados solicitados
+### 2. Insira os [dados solicitados](https://github.com/LMicol/Categorizador-Objetivo-ONU/wiki/Informa%C3%A7%C3%B5es-necess%C3%A1rias)
 ### 3. Pressione o botão "Classificar"
 
 
