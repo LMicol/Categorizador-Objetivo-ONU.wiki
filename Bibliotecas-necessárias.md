@@ -1,4 +1,4 @@
-# O que eu preciso para executar o programa no meu computador?
+## O que eu preciso para executar o programa no meu computador?
 
 Primeiramente é necessário que esteja instalado no seu computador a versão do Python 3.7.3 ou superior.
 Caso você não possua instalado pode baixar e instalar diretamente do [site oficial](https://www.python.org/downloads/)
