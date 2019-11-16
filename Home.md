@@ -35,10 +35,5 @@ Até o momento conseguimos classificar um projeto entre os objetivos: 2, 3, 4, 6
 
 ***
 
-### Índice:
-
-1. [Informações necessárias para classificação](https://github.com/LMicol/Categorizador-Objetivo-ONU/wiki/Informações-necessárias)
-2. [Plano de teste](https://github.com/LMicol/Categorizador-Objetivo-ONU/wiki/Plano-de-Testes)
-
 
 
