@@ -1,4 +1,4 @@
-## O que é preciso para realizar a classificação?
+## O que eu preciso para classificar meu projeto?
 
 Tenha em mãos os seguintes dados para informar ao programa:
 * Título do projeto
