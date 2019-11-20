@@ -9,4 +9,6 @@ Além disso algumas bibliotecas são necessárias e devem ser instaladas:
 * [sklearn](https://scikit-learn.org/stable/install.html)
 * [appJar](http://appjar.info/Install/)
 
+Você também pode executar o seguinte comando na pasta raiz desse repositório: "pip install -r requirements.txt"
+
 Pronto! =D agora você já pode executar o programa em sua máquina
